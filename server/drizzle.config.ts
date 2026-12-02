@@ -8,6 +8,6 @@ export default defineConfig({
   dbCredentials: {
     url:
       process.env.DATABASE_URL ??
-      'postgresql://postgres:postgres@localhost:5432/taskboard',
+      'postgresql://postgres:postgres@localhost:5433/taskboard',
   },
 })
