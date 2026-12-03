@@ -6,6 +6,15 @@
 
 ## Setup
 
+### Option A: Run everything with Docker
+```bash
+docker compose up --build -d
+docker compose exec server npm run db:seed
+```
+Then open `http://localhost:5173`.
+
+### Option B: Run locally with Node
+
 1. **Install dependencies:**
    ```bash
    cd server && npm install
